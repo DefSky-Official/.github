@@ -2,7 +2,7 @@
 
 # DefSky
 
-**[Official website](https://defsky-official.github.io/) · [Français](https://defsky-official.github.io/fr.html) · [YouTube](https://www.youtube.com/@DefSkyOfficial) · [Roblox](https://www.roblox.com/communities/13635615/DefSky) · [Instagram](https://www.instagram.com/defskyofficial/) · [Threads](https://www.threads.com/@defskyofficial)**
+**[Official website](https://defsky-official.github.io/) · [Français](https://defsky-official.github.io/fr.html)**
 
 **Built for people. Driven by innovation.**
 
@@ -32,6 +32,14 @@ DefSky is an independent, mission-driven initiative dedicated to building extrao
 | [DefSky Bot](https://github.com/DefSky-Official/DefSky-Bot) | Community automation |
 | [DefSky Business Suite](https://github.com/DefSky-Official/DefSky-Business-Suite) | Business software |
 | [Tactical Contested Extraction](https://github.com/DefSky-Official/Tactical-Contested-Extraction) | Game project |
+
+### Official channels
+
+**News & community:** [YouTube](https://www.youtube.com/@DefSkyOfficial) · [Instagram](https://www.instagram.com/defskyofficial/) · [Threads](https://www.threads.com/@defskyofficial) · [TikTok](https://www.tiktok.com/@defskyofficial) · [X](https://x.com/DefSkyOfficial) · [Facebook](https://www.facebook.com/profile.php?id=61598144660336) · [Bluesky](https://bsky.app/profile/defsky.bsky.social) · [Reddit](https://www.reddit.com/user/DefSkyOfficial/) · [LinkedIn](https://www.linkedin.com/company/defsky/)
+
+**Games & streaming:** [Roblox](https://www.roblox.com/communities/13635615/DefSky) · [Twitch](https://www.twitch.tv/defskyofficial) · [itch.io](https://defsky.itch.io/) · [Game Jolt](https://gamejolt.com/@DefSky)
+
+**Development & research:** [GitLab](https://gitlab.com/DefSky) · [Codeberg](https://codeberg.org/DefSky) · [Hugging Face](https://huggingface.co/DefSky) · [Docker Hub](https://hub.docker.com/u/defskyofficial)
 
 ### Community and founding documents
 
