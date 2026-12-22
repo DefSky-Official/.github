@@ -1,4 +1,8 @@
+[![DefSky — Built for people. Driven by innovation.](https://defsky-official.github.io/assets/defsky.png)](https://defsky-official.github.io/)
+
 # DefSky
+
+**[Official website](https://defsky-official.github.io/) · [Français](https://defsky-official.github.io/fr.html)**
 
 **Built for people. Driven by innovation.**
 
@@ -29,9 +33,11 @@ DefSky is an independent, mission-driven initiative dedicated to building extrao
 | [DefSky Business Suite](https://github.com/DefSky-Official/DefSky-Business-Suite) | Business software |
 | [Tactical Contested Extraction](https://github.com/DefSky-Official/Tactical-Contested-Extraction) | Game project |
 
-### Our founding documents
+### Community and founding documents
 
 Read the [manifesto](https://github.com/DefSky-Official/DefSky/blob/main/MANIFESTO.md), [draft constitution](https://github.com/DefSky-Official/DefSky/blob/main/CONSTITUTION.md), [player rights](https://github.com/DefSky-Official/DefSky/blob/main/PLAYER_RIGHTS.md), [employee rights](https://github.com/DefSky-Official/DefSky/blob/main/EMPLOYEE_RIGHTS.md) and [security guarantee proposal](https://github.com/DefSky-Official/DefSky/blob/main/SECURITY_GUARANTEE.md).
+
+For participation and safety, see the [community code of conduct](https://github.com/DefSky-Official/.github/blob/main/CODE_OF_CONDUCT.md), [contribution guidance](https://github.com/DefSky-Official/.github/blob/main/CONTRIBUTING.md) and [security reporting guidance](https://github.com/DefSky-Official/.github/blob/main/SECURITY.md).
 
 **Status:** DefSky's governance and contractual protections are proposals pending formal legal adoption, not currently enforceable guarantees. Technology roadmaps describe ambitions, not necessarily shipped features. Some repositories may be private.
 
