@@ -2,7 +2,7 @@
 
 # DefSky
 
-**[Official website](https://defsky-official.github.io/) · [Français](https://defsky-official.github.io/fr.html) · [YouTube](https://www.youtube.com/@DefSkyOfficial) · [Roblox](https://www.roblox.com/communities/13635615/DefSky) · [Instagram](https://www.instagram.com/defskyofficial/)**
+**[Official website](https://defsky-official.github.io/) · [Français](https://defsky-official.github.io/fr.html) · [YouTube](https://www.youtube.com/@DefSkyOfficial) · [Roblox](https://www.roblox.com/communities/13635615/DefSky) · [Instagram](https://www.instagram.com/defskyofficial/) · [Threads](https://www.threads.com/@defskyofficial)**
 
 **Built for people. Driven by innovation.**
 
