@@ -2,7 +2,7 @@
 
 # DefSky
 
-**[Official website](https://defsky-official.github.io/) · [Français](https://defsky-official.github.io/fr.html)**
+**[Official website](https://defsky-official.github.io/) · [Français](https://defsky-official.github.io/fr.html) · [YouTube](https://www.youtube.com/@DefSkyOfficial)**
 
 **Built for people. Driven by innovation.**
 
